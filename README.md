@@ -410,6 +410,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | Skill                                                                              | Description                                                                     | Works with                                      |
 | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------- |
 | [agmsg](https://github.com/fujibee/agmsg)                                          | Cross-agent messaging over a local SQLite database                              | Claude Code, Codex, Gemini CLI, Copilot         |
+| [Archiver](https://github.com/eigenstarr/archiver) | Index in every folder so agents find the right file without opening the rest | Claude Code, Codex, Cursor |
 | [Attention Span](https://github.com/alexgreensh/attention-span)                    | ADHD-friendly answer-first output styles that cut agent verbosity               | Claude Code, Codex, Cursor                      |
 | [Baidu Netdisk](https://github.com/baidu-netdisk/bdpan-storage)                    | Upload, search, read and manage Baidu Netdisk files                             | Claude Code, Codex, Cursor, Gemini CLI          |
 | [Bro](https://github.com/luchasarie/bro-skill)                                     | Re-explain the last dense reply in plain language with one command              | Claude Code, Codex, Cursor                      |
