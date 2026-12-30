@@ -153,6 +153,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Playwright Skill (TestDino)](https://github.com/testdino-hq/playwright-skill) | Playwright skill packs split into core, frontend, QA and CI topics               | Any                                      |
 | [QA Sweep](https://github.com/hajekt2/qa-sweep) | Browser QA of a running web app with proven bug reports and reviewed fix PRs | Any |
 | [TestMu AI Skills](https://github.com/LambdaTest/agent-skills)                 | Vendor skills for test automation frameworks across 15 plus languages            | Claude Code, Cursor, Gemini CLI, Copilot |
+| [Visual Diff Gate Lite](https://github.com/hangry-software/visual-diff-gate-lite) | Verify visual claims against real captures: MATCH, DEFECT or UNVERIFIED | Any |
 | [Web Quality Skills](https://github.com/addyosmani/web-quality-skills)         | Lighthouse, Core Web Vitals, accessibility and SEO audit and fix skills          | Claude Code, Codex, Cursor               |
 
 ### DevOps & Cloud
